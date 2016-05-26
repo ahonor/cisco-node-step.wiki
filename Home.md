@@ -37,9 +37,12 @@ Here is a YAML fragment from the plugin.yaml file to turn on this so called rend
             displayType: CODE
 
 
-Sometimes it's desirable to group plugin properties by concern. You can name the group using the `groupName` attribute.
-In this example the SSH configuration
-is grouped under the groupName, "SSH". Here are the SSH configuration properties:
+Sometimes it's desirable to group plugin properties by concern. The next screenshot shows the SSH key and options grouped together.
+
+[[plugin-config-props.png]]
+
+You name the group using the `groupName` attribute. In this example the SSH configuration
+is grouped under the groupName, "SSH". Here are the SSH configuration properties in the plugin.yaml:
 
         - name: ssh-key-storage-path
           title: SSH Keyfile
@@ -63,4 +66,3 @@ is grouped under the groupName, "SSH". Here are the SSH configuration properties
 
 It's also interesting to note how the SSH key data can be accessed from the Keystore using the "STORAGE_PATH" slectionAccessor. The `valueConversion` attribute tells rundeck to give the plugin the key data.
 
-[[plugin-config-props.png]]
