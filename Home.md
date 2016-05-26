@@ -1,4 +1,4 @@
-This Rundeck plugin example demonstrates how to use the CODE displayType rendering option to execute a batch of commands (in this case to a Cisco device).
+This Rundeck WorkflowNodeStep plugin example demonstrates how to use the CODE displayType rendering option to execute a batch of commands (in this case to a Cisco device).
 
 > Note: this is not a tutorial about managing Cisco devices via Rundeck but rather how to write a NodeStep plugin to automate a process to some Node but not via a node-executor.
 
