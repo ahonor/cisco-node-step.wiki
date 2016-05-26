@@ -15,6 +15,17 @@ In the screenshot, a user supplied input to two options to the job. The output s
 
 The plugin uses the `CODE` displayType to present a multi-line code editor so the job writer can declare multiple lines of IOS commands. 
 
+    conf t
+    vlan ${option.vlan_id}
+    name ${option.vlan_name}
+    end
+
+
+The screenshot below shows the code editor and some example IOS commands. 
+Note how you can embed Rundeck context variables. In this case option variables are referenced but you can reference node and job variables, too.
+
+[[job-def.png]]
+
 Here is a YAML fragment from the plugin.yaml file to turn on this so called rendering option:
 
         - name: ios_script
@@ -25,10 +36,6 @@ Here is a YAML fragment from the plugin.yaml file to turn on this so called rend
           renderingOptions:
             displayType: CODE
 
-The screenshot below shows the code editor and some example IOS commands. 
-Note how you can embed Rundeck context variables. In this case option variables are referenced but you can reference node and job variables, too.
-
-[[job-def.png]]
 
 Sometimes it's desirable to group plugin properties by concern. You can name the group using the `groupName` attribute.
 In this example the SSH configuration
