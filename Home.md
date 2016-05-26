@@ -29,7 +29,7 @@ is grouped under the groupName, "SSH". Here are the SSH configuration properties
           title: SSH Keyfile
           type: String
           required: false
-          description: "Storage path for ssh password."
+          description: "Storage path for ssh key."
           renderingOptions:
             groupName: SSH
             selectionAccessor: "STORAGE_PATH"
